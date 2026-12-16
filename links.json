@@ -1,0 +1,121 @@
+{
+  "_hilfe": "Pflege-Anleitung steht in README.md. status: live = sichtbar, test = sichtbar mit Beta-Schild, bald = versteckt (vorgemerkt).",
+  "profil": {
+    "name": "ArcKnoxx",
+    "untertitel": "Streamer, Gamer und Macher von Knoxx Apps",
+    "bild": "img/arcknoxx.webp"
+  },
+  "bereiche": [
+    {
+      "titel": "Community",
+      "eintraege": [
+        {
+          "id": "discord",
+          "titel": "Discord: Knoxx HQ",
+          "text": "Stream-Ping, Clips, Spieleabende, Beta-Tests",
+          "url": "https://discord.gg/mdDxnRbbRK",
+          "icon": "discord",
+          "farbe": "#5865F2",
+          "status": "live",
+          "gross": true
+        }
+      ]
+    },
+    {
+      "titel": "Meine Kanäle",
+      "eintraege": [
+        {
+          "id": "twitch",
+          "titel": "Twitch",
+          "text": "Live-Streams, schau rein",
+          "url": "https://www.twitch.tv/arcknoxx",
+          "icon": "twitch",
+          "farbe": "#9146FF",
+          "status": "live",
+          "vorschau": { "art": "twitch", "kanal": "arcknoxx" }
+        },
+        {
+          "id": "youtube",
+          "titel": "YouTube",
+          "text": "Clips, Shorts und Videos",
+          "url": "https://www.youtube.com/channel/UCF2AU11ve-ktwbt7X8Faj6A",
+          "icon": "youtube",
+          "farbe": "#FF0033",
+          "status": "live",
+          "vorschau": { "art": "youtube", "kanal_id": "UCF2AU11ve-ktwbt7X8Faj6A" }
+        },
+        {
+          "id": "tiktok",
+          "titel": "TikTok",
+          "text": "@arcknoxx, Clips vom Stream",
+          "url": "https://www.tiktok.com/@arcknoxx",
+          "icon": "tiktok",
+          "farbe": "#25F4EE",
+          "status": "live",
+          "vorschau": { "art": "tiktok", "name": "arcknoxx" }
+        },
+        {
+          "id": "instagram",
+          "titel": "Instagram",
+          "text": "@arc.knoxx, Reels und Storys",
+          "url": "https://www.instagram.com/arc.knoxx/",
+          "icon": "instagram",
+          "farbe": "#E1306C",
+          "status": "live"
+        },
+        {
+          "id": "facebook",
+          "titel": "Facebook",
+          "text": "Seite ArcKnoxx",
+          "url": "https://www.facebook.com/profile.php?id=61597655240146",
+          "icon": "facebook",
+          "farbe": "#1877F2",
+          "status": "live"
+        }
+      ]
+    },
+    {
+      "titel": "Apps von Knoxx Apps",
+      "eintraege": [
+        {
+          "id": "knoxxfit-android",
+          "titel": "KnoxxFit für Android",
+          "text": "Fitness mit Belohnungen. Jetzt als Tester mitmachen",
+          "url": "https://knoxxfit.knoxxapps.workers.dev/testen",
+          "icon": "android",
+          "farbe": "#2BD99A",
+          "status": "test"
+        },
+        {
+          "id": "knoxxfit-web",
+          "titel": "KnoxxFit Web-App",
+          "text": "Direkt im Browser, auch auf dem iPhone",
+          "url": "https://knoxxfit.knoxxapps.workers.dev/app/",
+          "icon": "knoxxfit",
+          "bild": "img/knoxxfit.png",
+          "farbe": "#2BD99A",
+          "status": "test"
+        }
+      ]
+    },
+    {
+      "titel": "Twitch-Erweiterungen",
+      "eintraege": [
+        { "id": "knoxxlists", "titel": "KnoxxLists+", "text": "Listen und Panels für deinen Kanal", "url": "https://dashboard.twitch.tv/extensions", "icon": "twitch", "farbe": "#9146FF", "status": "bald" },
+        { "id": "knoxxclocks", "titel": "KnoxxClocks", "text": "Timer in schönen Designs", "url": "https://dashboard.twitch.tv/extensions", "icon": "twitch", "farbe": "#9146FF", "status": "bald" },
+        { "id": "knoxxsong", "titel": "KnoxxCurrentSong", "text": "Zeigt, welcher Song gerade läuft", "url": "https://dashboard.twitch.tv/extensions", "icon": "twitch", "farbe": "#9146FF", "status": "bald" }
+      ]
+    },
+    {
+      "titel": "Plugins",
+      "eintraege": [
+        { "id": "knoxx-socials", "titel": "Knoxx Socials", "text": "Claude-Plugin für deine Social-Media-Kanäle", "url": "https://github.com/knoxx-apps", "icon": "knoxx", "farbe": "#2BD99A", "status": "bald" }
+      ]
+    }
+  ],
+  "fuss": {
+    "studio": "Knoxx Apps",
+    "kontakt": "knoxxapps@gmail.com",
+    "impressum": "https://knoxxfit.knoxxapps.workers.dev/impressum"
+  }
+}
