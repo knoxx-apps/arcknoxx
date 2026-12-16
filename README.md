@@ -1,6 +1,6 @@
 # ArcKnoxx · Alle Links
 
-Die Link-Seite für die Bio auf allen Plattformen: https://knoxx-apps.github.io/arcknoxx/
+Die Link-Seite für die Bio auf allen Plattformen: https://links.myknxx.com/ (alte Adresse knoxx-apps.github.io/arcknoxx leitet weiter; DNS: CNAME `links` → `knoxx-apps.github.io` bei ZAP, Datei `CNAME` nicht löschen)
 
 Gemacht von Albert aka ArcKnoxx (Knoxx Apps). Läuft kostenlos über GitHub Pages, ohne Cookies, ohne Tracking, ohne API-Schlüssel.
 
