@@ -38,10 +38,12 @@ KnoxxFit: sobald die App im Play Store öffentlich ist, beim Eintrag `knoxxfit-a
 | `bild` | nein | eigenes Bild statt Icon, z. B. `img/knoxxfit.png` |
 | `farbe` | nein | Farbe des Icon-Kästchens, z. B. `#9146FF` |
 | `gross` | nein | `true` = hervorgehobene Karte (Discord) |
-| `vorschau` | nein | `{ "art": "twitch", "kanal": "…" }`, `{ "art": "youtube", "kanal_id": "UC…" }` oder `{ "art": "tiktok", "name": "…" }` |
+| `vorschau` | nein | macht den Eintrag ein- und ausklappbar: `{ "art": "twitch", "kanal": "…" }`, `{ "art": "youtube", "kanal_id": "UC…", "liste": "shorts" }` (`shorts`, `videos` = Querformat, `alle`), `{ "art": "tiktok", "name": "…", "text": "…" }` (eigene Karte), `{ "art": "instagram", "beitrag": "https://www.instagram.com/p/…/" }`, `{ "art": "facebook", "seite": "https://…" }` |
 
-## Vorschauen
-Twitch (Live-Ansicht), YouTube (neuestes Video) und TikTok (Profil mit neuesten Videos) laden erst, wenn man auf „laden“ tippt (Datenschutz). Man kann „immer direkt laden“ anhaken; das merkt sich nur der eigene Browser. Instagram und Facebook haben keine kostenlose Vorschau ohne Zugangsdaten; dort gibt es den schönen Profil-Link.
+## Vorschauen (ausklappbar)
+Twitch, YouTube, TikTok, Instagram und Facebook sind ein- und ausklappbar. Beim Aufklappen lädt der Inhalt direkt: Twitch-Live-Ansicht, YouTube-Shorts, TikTok-Karte im Knoxx-Design, neuester Insta-Fotobeitrag, Facebook-Seite. Darunter immer ein Knopf zum Profil. Discord und Apps sind direkte Links.
+- **Neues Insta-Foto?** In `links.json` bei `instagram` den Link in `vorschau.beitrag` ersetzen.
+- **Erstes Querformat-Video auf YouTube?** Bei `youtube` `"liste": "videos"` (nur Querformat) oder `"alle"` setzen.
 
 ## Andere Projekte
 Neue Veröffentlichung? Kurz als Übergabe-Issue an Projekt Knoxx melden (siehe knoxx-gedaechtnis `uebergaben.md`) oder direkt per PR hier eintragen.

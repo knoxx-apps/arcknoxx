@@ -32,17 +32,24 @@
           "icon": "twitch",
           "farbe": "#9146FF",
           "status": "live",
-          "vorschau": { "art": "twitch", "kanal": "arcknoxx" }
+          "vorschau": {
+            "art": "twitch",
+            "kanal": "arcknoxx"
+          }
         },
         {
           "id": "youtube",
           "titel": "YouTube",
-          "text": "Clips, Shorts und Videos",
+          "text": "Shorts und Clips vom Stream",
           "url": "https://www.youtube.com/channel/UCF2AU11ve-ktwbt7X8Faj6A",
           "icon": "youtube",
           "farbe": "#FF0033",
           "status": "live",
-          "vorschau": { "art": "youtube", "kanal_id": "UCF2AU11ve-ktwbt7X8Faj6A" }
+          "vorschau": {
+            "art": "youtube",
+            "kanal_id": "UCF2AU11ve-ktwbt7X8Faj6A",
+            "liste": "shorts"
+          }
         },
         {
           "id": "tiktok",
@@ -52,16 +59,24 @@
           "icon": "tiktok",
           "farbe": "#25F4EE",
           "status": "live",
-          "vorschau": { "art": "tiktok", "name": "arcknoxx" }
+          "vorschau": {
+            "art": "tiktok",
+            "name": "arcknoxx",
+            "text": "Clips vom Stream, fast jeden Tag neu"
+          }
         },
         {
           "id": "instagram",
           "titel": "Instagram",
-          "text": "@arc.knoxx, Reels und Storys",
+          "text": "@arc.knoxx, Fotos und Reels",
           "url": "https://www.instagram.com/arc.knoxx/",
           "icon": "instagram",
           "farbe": "#E1306C",
-          "status": "live"
+          "status": "live",
+          "vorschau": {
+            "art": "instagram",
+            "beitrag": "https://www.instagram.com/p/Dc_9-76kcwj/"
+          }
         },
         {
           "id": "facebook",
@@ -70,7 +85,11 @@
           "url": "https://www.facebook.com/profile.php?id=61597655240146",
           "icon": "facebook",
           "farbe": "#1877F2",
-          "status": "live"
+          "status": "live",
+          "vorschau": {
+            "art": "facebook",
+            "seite": "https://www.facebook.com/profile.php?id=61597655240146"
+          }
         }
       ]
     },
@@ -101,15 +120,47 @@
     {
       "titel": "Twitch-Erweiterungen",
       "eintraege": [
-        { "id": "knoxxlists", "titel": "KnoxxLists+", "text": "Listen und Panels für deinen Kanal", "url": "https://dashboard.twitch.tv/extensions", "icon": "twitch", "farbe": "#9146FF", "status": "bald" },
-        { "id": "knoxxclocks", "titel": "KnoxxClocks", "text": "Timer in schönen Designs", "url": "https://dashboard.twitch.tv/extensions", "icon": "twitch", "farbe": "#9146FF", "status": "bald" },
-        { "id": "knoxxsong", "titel": "KnoxxCurrentSong", "text": "Zeigt, welcher Song gerade läuft", "url": "https://dashboard.twitch.tv/extensions", "icon": "twitch", "farbe": "#9146FF", "status": "bald" }
+        {
+          "id": "knoxxlists",
+          "titel": "KnoxxLists+",
+          "text": "Listen und Panels für deinen Kanal",
+          "url": "https://dashboard.twitch.tv/extensions",
+          "icon": "twitch",
+          "farbe": "#9146FF",
+          "status": "bald"
+        },
+        {
+          "id": "knoxxclocks",
+          "titel": "KnoxxClocks",
+          "text": "Timer in schönen Designs",
+          "url": "https://dashboard.twitch.tv/extensions",
+          "icon": "twitch",
+          "farbe": "#9146FF",
+          "status": "bald"
+        },
+        {
+          "id": "knoxxsong",
+          "titel": "KnoxxCurrentSong",
+          "text": "Zeigt, welcher Song gerade läuft",
+          "url": "https://dashboard.twitch.tv/extensions",
+          "icon": "twitch",
+          "farbe": "#9146FF",
+          "status": "bald"
+        }
       ]
     },
     {
       "titel": "Plugins",
       "eintraege": [
-        { "id": "knoxx-socials", "titel": "Knoxx Socials", "text": "Claude-Plugin für deine Social-Media-Kanäle", "url": "https://github.com/knoxx-apps", "icon": "knoxx", "farbe": "#2BD99A", "status": "bald" }
+        {
+          "id": "knoxx-socials",
+          "titel": "Knoxx Socials",
+          "text": "Claude-Plugin für deine Social-Media-Kanäle",
+          "url": "https://github.com/knoxx-apps",
+          "icon": "knoxx",
+          "farbe": "#2BD99A",
+          "status": "bald"
+        }
       ]
     }
   ],

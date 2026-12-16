@@ -6,6 +6,7 @@
 <title>ArcKnoxx · Alle Links</title>
 <meta name="description" content="ArcKnoxx: Discord Knoxx HQ, Twitch, YouTube, TikTok, Instagram, Facebook und die Apps von Knoxx Apps an einem Ort.">
 <meta name="theme-color" content="#0d0a17">
+<meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ArcKnoxx · Alle Links">
 <meta property="og:description" content="Discord, Streams, Clips und Apps von ArcKnoxx und Knoxx Apps.">
@@ -16,7 +17,9 @@
 <link rel="apple-touch-icon" href="img/arcknoxx.webp">
 <link rel="preload" href="links.json" as="fetch" crossorigin>
 <style>
+::selection{background:rgba(145,70,255,.5)}
 :root{
+  color-scheme:dark;
   --bg:#0d0a17;--karte:#17122a;--karte2:#1e1836;--rand:#2c2448;--text:#f3f0ff;--leise:#a79fc4;
   --lila:#9146ff;--gruen:#2bd99a;--cyan:#22d3ee;--verlauf:linear-gradient(120deg,#9146ff 0%,#2bd99a 70%,#22d3ee 100%);
   --rad:18px;
@@ -57,19 +60,31 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:1.4px;color:var(--leis
 .gross .link{background:#1a1433;border-radius:calc(var(--rad) - 2px);padding:18px 16px}
 .gross .link:hover{background:#221a42}
 .gross .titel{font-size:18px}
-.vorschau{border-top:1px solid var(--rand);background:#0b0814}
-.platz{position:relative;display:grid;place-items:center;text-align:center;padding:18px 16px}
-.platz.an{aspect-ratio:16/9;padding:0}
-.platz iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.laden{font:inherit;font-weight:700;color:#fff;background:var(--f,#9146ff);border:0;border-radius:999px;padding:10px 18px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
-.laden svg{width:18px;height:18px;fill:currentColor;flex:0 0 auto}
-.laden.hell{color:#000}
-.laden:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.hinweis{font-size:12px;color:var(--leise);margin:10px auto 0;max-width:340px}
-.tiktok{padding:8px;display:flex;justify-content:center}
-.tiktok blockquote{margin:0!important}
-.immer{display:flex;gap:8px;align-items:center;justify-content:center;font-size:13px;color:var(--leise);margin:22px 0 0}
-.immer input{accent-color:var(--gruen);width:16px;height:16px;flex:0 0 auto}
+.kopf{display:flex;align-items:center;gap:14px;padding:14px;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer;transition:background .15s}
+.kopf:hover,.kopf:focus-visible{background:var(--karte2)}
+.kopf:focus-visible{outline:2px solid var(--gruen);outline-offset:-2px}
+.klappe{flex:0 0 auto;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:var(--leise);border:1px solid var(--rand);transition:transform .2s}
+.kopf[aria-expanded="true"] .klappe{transform:rotate(180deg);color:var(--text)}
+.klappe svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.5}
+.panel{border-top:1px solid var(--rand);background:#0b0814;padding:12px}
+.panel[hidden]{display:none}
+.rahmen{position:relative;border-radius:12px;overflow:hidden;background:#000}
+.rahmen iframe{display:block;width:100%;border:0}
+.quer iframe{aspect-ratio:16/9}
+.hochkant{max-width:340px;margin:0 auto}
+.hochkant iframe{aspect-ratio:9/16;max-height:620px}
+.insta{max-width:420px;margin:0 auto;background:#fff}
+.fb{max-width:500px;margin:0 auto;background:#fff}
+.profil{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px auto 2px;width:fit-content;font-weight:700;text-decoration:none;color:#fff;background:var(--f,#9146ff);border-radius:999px;padding:10px 20px}
+.profil.hell{color:#000}
+.profil svg{width:18px;height:18px;fill:currentColor}
+.profil:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.tt{position:relative;border-radius:14px;padding:22px 16px 18px;text-align:center;overflow:hidden;background:radial-gradient(420px 220px at 0% 0%,rgba(37,244,238,.22),transparent 60%),radial-gradient(420px 220px at 100% 100%,rgba(254,44,85,.22),transparent 60%),#0f0c1c;border:1px solid var(--rand)}
+.tt img{width:84px;height:84px;border-radius:50%;border:3px solid #0f0c1c;box-shadow:-3px -2px 0 #25F4EE,3px 2px 0 #FE2C55}
+.tt .handle{font-size:22px;font-weight:800;margin:10px 0 2px;text-shadow:-2px -1px 0 rgba(37,244,238,.6),2px 1px 0 rgba(254,44,85,.6)}
+.tt p{color:var(--leise);margin:4px auto 0;max-width:320px;font-size:14px}
+.tt .profil{background:#FE2C55;color:#fff;box-shadow:-3px -3px 0 #25F4EE}
+.leer{color:var(--leise);font-size:14px;text-align:center;padding:8px}
 footer{margin-top:34px;text-align:center;color:var(--leise);font-size:13px}
 footer img{width:34px;height:34px;border-radius:50%;vertical-align:middle;margin-right:6px}
 footer nav{margin-top:10px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
@@ -89,7 +104,6 @@ footer a{color:var(--leise)}
   </header>
   <div id="liste" aria-live="polite"></div>
   <noscript><div class="fehler">Bitte JavaScript einschalten. Direkt zum Discord: <a href="https://discord.gg/mdDxnRbbRK">discord.gg/mdDxnRbbRK</a></div></noscript>
-  <label class="immer" id="immerZeile" hidden><input type="checkbox" id="immer"> Vorschauen von Twitch, YouTube und TikTok immer direkt laden</label>
   <footer>
     <div><img src="img/knoxx-apps.png" alt="" width="34" height="34">Gemacht von Albert aka ArcKnoxx · <b>Knoxx Apps</b></div>
     <nav id="fussnav">
@@ -102,11 +116,7 @@ footer a{color:var(--leise)}
 <script>
 (function(){
   "use strict";
-  var IMMER = "knoxx-vorschau-immer";
-  var immer = false;
-  try { immer = localStorage.getItem(IMMER) === "1"; } catch (e) {}
   var helleFarben = { "#25F4EE": 1, "#2BD99A": 1 };
-  var vorschauLader = [];
 
   function el(tag, attrs, kinder) {
     var n = document.createElement(tag);
@@ -127,8 +137,22 @@ footer a{color:var(--leise)}
     s.appendChild(u);
     return s;
   }
+  function pfeilRunter() {
+    var ns = "http://www.w3.org/2000/svg";
+    var s = document.createElementNS(ns, "svg");
+    s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true");
+    var p = document.createElementNS(ns, "path");
+    p.setAttribute("d", "M6 9l6 6 6-6"); p.setAttribute("stroke-linecap", "round"); p.setAttribute("stroke-linejoin", "round");
+    s.appendChild(p);
+    return s;
+  }
   function sichtbar(e) { return e.status === "live" || e.status === "test"; }
   function hell(farbe) { return !!helleFarben[String(farbe || "").toUpperCase()]; }
+  function frame(src, titel, extra) {
+    var a = { src: src, title: titel, loading: "lazy", allowfullscreen: "", referrerpolicy: "strict-origin-when-cross-origin" };
+    for (var k in extra || {}) a[k] = extra[k];
+    return el("iframe", a);
+  }
 
   function ikon(e) {
     var box = el("span", { class: "ikon" + (hell(e.farbe) ? " hell" : "") });
@@ -139,57 +163,84 @@ footer a{color:var(--leise)}
     return box;
   }
 
+  // Was beim Aufklappen erscheint. Kein Schlüssel, keine Kosten: nur offizielle Einbettungen.
+  var LISTE = { shorts: "UUSH", videos: "UULF", alle: "UU" };
   var VORSCHAU = {
-    twitch: { knopf: "Live-Ansicht laden", anbieter: "Twitch", bau: function (v, platz) {
-      platz.appendChild(el("iframe", { src: "https://player.twitch.tv/?channel=" + encodeURIComponent(v.kanal) + "&parent=" + location.hostname + "&muted=true&autoplay=true", title: "Twitch-Stream von " + v.kanal, allowfullscreen: "", allow: "autoplay; fullscreen" }));
-    }},
-    youtube: { knopf: "Neuestes Video laden", anbieter: "YouTube (ohne Cookies bis zum Abspielen)", bau: function (v, platz) {
-      var liste = "UU" + String(v.kanal_id).slice(2);
-      platz.appendChild(el("iframe", { src: "https://www.youtube-nocookie.com/embed/videoseries?list=" + liste + "&rel=0", title: "Neueste YouTube-Videos", allowfullscreen: "", allow: "encrypted-media; picture-in-picture; fullscreen" }));
-    }},
-    tiktok: { knopf: "Neueste TikToks laden", anbieter: "TikTok", hoch: true, bau: function (v, platz) {
-      platz.className = "tiktok";
-      var bq = el("blockquote", { class: "tiktok-embed", cite: "https://www.tiktok.com/@" + v.name, "data-unique-id": v.name, "data-embed-type": "creator", style: "max-width:780px;min-width:288px" }, [
-        el("section", {}, [el("a", { href: "https://www.tiktok.com/@" + v.name, target: "_blank", rel: "noopener", text: "@" + v.name })])
+    twitch: function (v) {
+      return el("div", { class: "rahmen quer" }, [frame("https://player.twitch.tv/?channel=" + encodeURIComponent(v.kanal) + "&parent=" + location.hostname + "&muted=true&autoplay=true", "Twitch-Stream von " + v.kanal, { allow: "autoplay; fullscreen" })]);
+    },
+    youtube: function (v) {
+      var art = v.liste || "shorts";
+      var liste = (LISTE[art] || "UU") + String(v.kanal_id).slice(2);
+      return el("div", { class: "rahmen " + (art === "shorts" ? "hochkant" : "quer") }, [frame("https://www.youtube-nocookie.com/embed/videoseries?list=" + liste + "&rel=0", "Neueste YouTube-" + (art === "shorts" ? "Shorts" : "Videos"), { allow: "encrypted-media; picture-in-picture; fullscreen" })]);
+    },
+    tiktok: function (v, e) {
+      return el("div", { class: "tt" }, [
+        el("img", { src: v.bild || "img/arcknoxx.webp", alt: "", width: "84", height: "84", loading: "lazy" }),
+        el("div", { class: "handle", text: "@" + v.name }),
+        v.text ? el("p", { text: v.text }) : null
       ]);
-      platz.appendChild(bq);
-      platz.appendChild(el("script", { src: "https://www.tiktok.com/embed.js", async: "" }));
-    }}
-  };
-
-  function vorschau(e) {
-    var art = VORSCHAU[e.vorschau.art];
-    if (!art) return null;
-    var platz = el("div", { class: "platz" });
-    var knopf = el("button", { class: "laden" + (hell(e.farbe) ? " hell" : ""), type: "button" }, [svg(e.icon), el("span", { text: art.knopf })]);
-    knopf.style.setProperty("--f", e.farbe);
-    var hinweis = el("p", { class: "hinweis", text: "Erst beim Klick verbindet sich die Seite mit " + art.anbieter + "." });
-    var innen = el("div", {}, [knopf, hinweis]);
-    platz.appendChild(innen);
-    var geladen = false;
-    function laden() {
-      if (geladen) return; geladen = true;
-      platz.removeChild(innen);
-      if (!art.hoch) platz.classList.add("an");
-      art.bau(e.vorschau, platz);
+    },
+    instagram: function (v) {
+      var id = String(v.beitrag).match(/\/(p|reel)\/([\w-]+)/);
+      if (!id) return el("p", { class: "leer", text: "Neuester Beitrag folgt." });
+      var f = frame("https://www.instagram.com/" + id[1] + "/" + id[2] + "/embed/", "Neuester Instagram-Beitrag", { scrolling: "no" });
+      f.style.height = "560px";
+      var box = el("div", { class: "rahmen insta" }, [f]);
+      // Höhe an die Breite anpassen: Bild ist quadratisch, dazu Kopf- und Fußzeile von Instagram.
+      function passen() { f.style.height = Math.round(box.clientWidth + 170) + "px"; }
+      requestAnimationFrame(passen); addEventListener("resize", passen);
+      return box;
+    },
+    facebook: function (v) {
+      var box = el("div", { class: "rahmen fb" });
+      var f = frame("", "Facebook-Seite", { scrolling: "no", allow: "encrypted-media" });
+      f.style.height = "500px";
+      box.appendChild(f);
+      requestAnimationFrame(function () {
+        var w = Math.max(180, Math.min(500, box.clientWidth));
+        f.src = "https://www.facebook.com/plugins/page.php?href=" + encodeURIComponent(v.seite) + "&tabs=timeline&width=" + w + "&height=500&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false&locale=de_DE";
+      });
+      return box;
     }
-    knopf.addEventListener("click", laden);
-    vorschauLader.push(laden);
-    if (immer) laden();
-    return el("div", { class: "vorschau" }, [platz]);
+  };
+  var KNOPF = { twitch: "Kanal öffnen", youtube: "Kanal öffnen", tiktok: "Auf TikTok folgen", instagram: "Profil öffnen", facebook: "Seite öffnen" };
+
+  function textTeil(e) {
+    var titel = el("span", { class: "titel" }, [document.createTextNode(e.titel)]);
+    if (e.status === "test") titel.appendChild(el("span", { class: "schild", text: "Beta" }));
+    return el("span", { class: "inhalt" }, [titel, e.text ? el("span", { class: "text", text: e.text }) : null]);
+  }
+
+  function klappbar(e) {
+    var bau = VORSCHAU[e.vorschau.art];
+    var pid = "panel-" + e.id;
+    var kopf = el("button", { class: "kopf", type: "button", "aria-expanded": "false", "aria-controls": pid }, [
+      ikon(e), textTeil(e), el("span", { class: "klappe" }, [pfeilRunter()])
+    ]);
+    var panel = el("div", { class: "panel", id: pid, hidden: "" });
+    var gebaut = false;
+    kopf.addEventListener("click", function () {
+      var auf = kopf.getAttribute("aria-expanded") !== "true";
+      kopf.setAttribute("aria-expanded", String(auf));
+      panel.hidden = !auf;
+      if (auf && !gebaut) {
+        gebaut = true;
+        if (bau) panel.appendChild(bau(e.vorschau, e));
+        var knopf = el("a", { class: "profil" + (hell(e.farbe) ? " hell" : ""), href: e.url, target: "_blank", rel: "noopener" }, [svg(e.icon), el("span", { text: KNOPF[e.vorschau.art] || "Öffnen" })]);
+        knopf.style.setProperty("--f", e.farbe);
+        panel.appendChild(knopf);
+      }
+    });
+    return el("div", { class: "eintrag" }, [kopf, panel]);
   }
 
   function eintrag(e) {
-    var titel = el("span", { class: "titel" }, [document.createTextNode(e.titel)]);
-    if (e.status === "test") titel.appendChild(el("span", { class: "schild", text: "Beta" }));
+    if (e.vorschau) return klappbar(e);
     var link = el("a", { class: "link", href: e.url, target: "_blank", rel: "noopener", "data-id": e.id }, [
-      ikon(e),
-      el("span", { class: "inhalt" }, [titel, e.text ? el("span", { class: "text", text: e.text }) : null]),
-      el("span", { class: "pfeil", "aria-hidden": "true", text: "›" })
+      ikon(e), textTeil(e), el("span", { class: "pfeil", "aria-hidden": "true", text: "›" })
     ]);
-    var box = el("div", { class: "eintrag" + (e.gross ? " gross" : "") }, [link]);
-    if (e.vorschau) { var v = vorschau(e); if (v) box.appendChild(v); }
-    return box;
+    return el("div", { class: "eintrag" + (e.gross ? " gross" : "") }, [link]);
   }
 
   function zeigen(daten) {
@@ -199,15 +250,13 @@ footer a{color:var(--leise)}
     if (p.bild) document.getElementById("bild").src = p.bild;
     var liste = document.getElementById("liste");
     var schnell = document.getElementById("schnell");
-    var hatVorschau = false;
     (daten.bereiche || []).forEach(function (b) {
       var eintraege = (b.eintraege || []).filter(sichtbar);
       if (!eintraege.length) return;
       liste.appendChild(el("h2", { text: b.titel }));
       eintraege.forEach(function (e) {
         liste.appendChild(eintrag(e));
-        if (e.vorschau) hatVorschau = true;
-        if (e.icon && document.getElementById("i-" + e.icon) && !e.bild && b.titel !== "Apps von Knoxx Apps" && schnell.children.length < 7 && /^(discord|twitch|youtube|tiktok|instagram|facebook)$/.test(e.icon)) {
+        if (!e.bild && /^(discord|twitch|youtube|tiktok|instagram|facebook)$/.test(e.icon || "") && schnell.children.length < 7) {
           schnell.appendChild(el("a", { href: e.url, target: "_blank", rel: "noopener", "aria-label": e.titel, title: e.titel }, [svg(e.icon)]));
         }
       });
@@ -215,15 +264,6 @@ footer a{color:var(--leise)}
     var f = daten.fuss || {};
     if (f.impressum) document.getElementById("impressum").href = f.impressum;
     if (f.kontakt) document.getElementById("kontakt").href = "mailto:" + f.kontakt;
-    if (hatVorschau) {
-      var zeile = document.getElementById("immerZeile"), box = document.getElementById("immer");
-      zeile.hidden = false; box.checked = immer;
-      box.addEventListener("change", function () {
-        immer = box.checked;
-        try { box.checked ? localStorage.setItem(IMMER, "1") : localStorage.removeItem(IMMER); } catch (e) {}
-        if (immer) vorschauLader.forEach(function (l) { l(); });
-      });
-    }
   }
 
   fetch("links.json", { cache: "no-cache" })

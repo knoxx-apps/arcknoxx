@@ -12,7 +12,7 @@ try {
 
 const STATUS = ['live', 'test', 'bald'];
 const ICONS = ['discord', 'twitch', 'youtube', 'tiktok', 'instagram', 'facebook', 'android', 'knoxx', 'knoxxfit'];
-const VORSCHAU = { twitch: ['kanal'], youtube: ['kanal_id'], tiktok: ['name'] };
+const VORSCHAU = { twitch: ['kanal'], youtube: ['kanal_id'], tiktok: ['name'], instagram: ['beitrag'], facebook: ['seite'] };
 const html = readFileSync('index.html', 'utf8');
 const ids = new Set();
 
@@ -43,6 +43,8 @@ for (const [bi, b] of (daten.bereiche || []).entries()) {
       if (!pflicht) fehler.push(`${w}: vorschau.art muss ${Object.keys(VORSCHAU).join(', ')} sein`);
       else for (const f of pflicht) if (!e.vorschau[f]) fehler.push(`${w}: vorschau.${f} fehlt`);
       if (e.vorschau.art === 'youtube' && !/^UC[\w-]{22}$/.test(e.vorschau.kanal_id || '')) fehler.push(`${w}: vorschau.kanal_id muss mit UC anfangen (24 Zeichen)`);
+      if (e.vorschau.art === 'youtube' && e.vorschau.liste && !['shorts', 'videos', 'alle'].includes(e.vorschau.liste)) fehler.push(`${w}: vorschau.liste muss shorts, videos oder alle sein`);
+      if (e.vorschau.art === 'instagram' && !/^https:\/\/www\.instagram\.com\/(p|reel)\/[\w-]+\/?$/.test(e.vorschau.beitrag || '')) fehler.push(`${w}: vorschau.beitrag muss ein Instagram-Beitragslink sein (https://www.instagram.com/p/…/)`);
     }
     if (/\b(token|secret|passwort|password|api[_-]?key)\b/i.test(JSON.stringify(e))) fehler.push(`${w}: sieht nach Geheimnis aus, das gehört nicht hierher`);
   }
