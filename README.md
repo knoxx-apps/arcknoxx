@@ -7,6 +7,7 @@ Gemacht von Albert aka ArcKnoxx (Knoxx Apps). Läuft kostenlos über GitHub Page
 ## Was drin ist
 - `links.json`: **die einzige Datei, die man pflegt.** Alle Links stehen hier.
 - `index.html`: baut die Seite aus `links.json` (Design, Icons, Vorschauen).
+- `minecraft.html`: Anleitung zum KnoxxServer (ATM10 Sky · Knoxx Voice Edition). Kein Modpack-Download: ATM-Packs dürfen nicht weiterverteilt werden, Spieler holen das Original bei CurseForge und installieren die Voice-Mods dazu.
 - `datenschutz.html`: Datenschutz der Seite. Impressum = KnoxxFit-Impressum.
 - `img/`: Profilbild (Twitch-Avatar), Knoxx-Apps-Logo, KnoxxFit-Logo, Vorschaubild für geteilte Links (`og.jpg`).
 - `scripts/pruefen.mjs`: prüft `links.json` (läuft bei jedem PR als Check „Links prüfen“).
