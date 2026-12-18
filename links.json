@@ -162,6 +162,20 @@
           "status": "bald"
         }
       ]
+    },
+    {
+      "titel": "Minecraft",
+      "eintraege": [
+        {
+          "id": "atm10-knoxx-voice",
+          "titel": "ATM10 Sky · Knoxx Voice Edition",
+          "text": "Mein Modpack-Server mit Voice Chat. Anleitung und Adresse play.myknxx.com",
+          "url": "https://links.myknxx.com/minecraft.html",
+          "bild": "img/atm10-sky.png",
+          "farbe": "#2BD99A",
+          "status": "live"
+        }
+      ]
     }
   ],
   "fuss": {
