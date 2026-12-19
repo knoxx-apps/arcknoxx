@@ -2,7 +2,7 @@
   "_hilfe": "Pflege-Anleitung steht in README.md. status: live = sichtbar, test = sichtbar mit Beta-Schild, bald = versteckt (vorgemerkt).",
   "profil": {
     "name": "ArcKnoxx",
-    "untertitel": "Streamer, Gamer und Macher von Knoxx Apps",
+    "untertitel": "Streamer, Minecraft-Community und Macher von Knoxx Apps · live Sonntag 14 Uhr",
     "bild": "img/arcknoxx.webp"
   },
   "bereiche": [
@@ -12,7 +12,7 @@
         {
           "id": "discord",
           "titel": "Discord: Knoxx HQ",
-          "text": "Stream-Ping, Clips, Spieleabende, Beta-Tests",
+          "text": "Stream-Ping, Minecraft-Server-Zugang, Spieleabende, Beta-Tests",
           "url": "https://discord.gg/mdDxnRbbRK",
           "icon": "discord",
           "farbe": "#5865F2",
@@ -22,12 +22,26 @@
       ]
     },
     {
+      "titel": "Minecraft",
+      "eintraege": [
+        {
+          "id": "atm10-knoxx-voice",
+          "titel": "ATM10 Sky · Knoxx Voice Edition",
+          "text": "Mein Modpack-Server mit Voice Chat. Anleitung und Adresse play.myknxx.com",
+          "url": "https://links.myknxx.com/minecraft.html",
+          "bild": "img/atm10-sky.png",
+          "farbe": "#2BD99A",
+          "status": "live"
+        }
+      ]
+    },
+    {
       "titel": "Meine Kanäle",
       "eintraege": [
         {
           "id": "twitch",
           "titel": "Twitch",
-          "text": "Live-Streams, schau rein",
+          "text": "Live jeden Sonntag 14 Uhr, Minecraft und mehr",
           "url": "https://www.twitch.tv/arcknoxx",
           "icon": "twitch",
           "farbe": "#9146FF",
@@ -40,7 +54,7 @@
         {
           "id": "youtube",
           "titel": "YouTube",
-          "text": "Shorts und Clips vom Stream",
+          "text": "Shorts aus dem Stream, fast jeden Tag",
           "url": "https://www.youtube.com/channel/UCF2AU11ve-ktwbt7X8Faj6A",
           "icon": "youtube",
           "farbe": "#FF0033",
@@ -54,7 +68,7 @@
         {
           "id": "tiktok",
           "titel": "TikTok",
-          "text": "@arcknoxx, Clips vom Stream",
+          "text": "@arcknoxx, die besten Momente aus dem Stream",
           "url": "https://www.tiktok.com/@arcknoxx",
           "icon": "tiktok",
           "farbe": "#25F4EE",
@@ -68,7 +82,7 @@
         {
           "id": "instagram",
           "titel": "Instagram",
-          "text": "@arc.knoxx, Fotos und Reels",
+          "text": "@arc.knoxx, Reels aus dem Stream",
           "url": "https://www.instagram.com/arc.knoxx/",
           "icon": "instagram",
           "farbe": "#E1306C",
@@ -160,20 +174,6 @@
           "icon": "knoxx",
           "farbe": "#2BD99A",
           "status": "bald"
-        }
-      ]
-    },
-    {
-      "titel": "Minecraft",
-      "eintraege": [
-        {
-          "id": "atm10-knoxx-voice",
-          "titel": "ATM10 Sky · Knoxx Voice Edition",
-          "text": "Mein Modpack-Server mit Voice Chat. Anleitung und Adresse play.myknxx.com",
-          "url": "https://links.myknxx.com/minecraft.html",
-          "bild": "img/atm10-sky.png",
-          "farbe": "#2BD99A",
-          "status": "live"
         }
       ]
     }
