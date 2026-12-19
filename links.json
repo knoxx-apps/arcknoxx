@@ -100,7 +100,7 @@
           "id": "knoxxfit-android",
           "titel": "KnoxxFit für Android",
           "text": "Fitness mit Belohnungen. Jetzt als Tester mitmachen",
-          "url": "https://knoxxfit.knoxxapps.workers.dev/testen",
+          "url": "https://knoxxfit.myknxx.com/testen",
           "icon": "android",
           "farbe": "#2BD99A",
           "status": "test"
@@ -109,7 +109,7 @@
           "id": "knoxxfit-web",
           "titel": "KnoxxFit Web-App",
           "text": "Direkt im Browser, auch auf dem iPhone",
-          "url": "https://knoxxfit.knoxxapps.workers.dev/app/",
+          "url": "https://knoxxfit.myknxx.com/app/",
           "icon": "knoxxfit",
           "bild": "img/knoxxfit.png",
           "farbe": "#2BD99A",
@@ -181,6 +181,6 @@
   "fuss": {
     "studio": "Knoxx Apps",
     "kontakt": "knoxxapps@gmail.com",
-    "impressum": "https://knoxxfit.knoxxapps.workers.dev/impressum"
+    "impressum": "https://knoxxfit.myknxx.com/impressum"
   }
 }
