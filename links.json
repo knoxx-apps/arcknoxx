@@ -2,7 +2,7 @@
   "_hilfe": "Pflege-Anleitung steht in README.md. status: live = sichtbar, test = sichtbar mit Beta-Schild, bald = versteckt (vorgemerkt).",
   "profil": {
     "name": "ArcKnoxx",
-    "untertitel": "Streamer, Gamer und Macher von Knoxx Apps. Mit eigenem Minecraft-Server",
+    "untertitel": "Streamer, Gamer und Macher von Knoxx Apps. Gezockt wird, worauf ich Lust habe",
     "bild": "img/arcknoxx.webp"
   },
   "bereiche": [
@@ -22,26 +22,12 @@
       ]
     },
     {
-      "titel": "Minecraft",
-      "eintraege": [
-        {
-          "id": "atm10-knoxx-voice",
-          "titel": "ATM10 Sky · Knoxx Voice Edition",
-          "text": "Mein Modpack-Server mit Voice Chat. Anleitung und Adresse play.myknxx.com",
-          "url": "https://links.myknxx.com/minecraft.html",
-          "bild": "img/atm10-sky.png",
-          "farbe": "#2BD99A",
-          "status": "live"
-        }
-      ]
-    },
-    {
       "titel": "Meine Kanäle",
       "eintraege": [
         {
           "id": "twitch",
           "titel": "Twitch",
-          "text": "Mal Minecraft, mal was ganz anderes. Schau live rein",
+          "text": "Jedes Mal was anderes. Schau live rein",
           "url": "https://www.twitch.tv/arcknoxx",
           "icon": "twitch",
           "farbe": "#9146FF",
@@ -104,6 +90,20 @@
             "art": "facebook",
             "seite": "https://www.facebook.com/profile.php?id=61597655240146"
           }
+        }
+      ]
+    },
+    {
+      "titel": "Minecraft",
+      "eintraege": [
+        {
+          "id": "atm10-knoxx-voice",
+          "titel": "ATM10 Sky · Knoxx Voice Edition",
+          "text": "Mein Modpack-Server mit Voice Chat. Anleitung und Adresse play.myknxx.com",
+          "url": "https://links.myknxx.com/minecraft.html",
+          "bild": "img/atm10-sky.png",
+          "farbe": "#2BD99A",
+          "status": "live"
         }
       ]
     },
